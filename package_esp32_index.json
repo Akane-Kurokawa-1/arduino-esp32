@@ -5660,7 +5660,384 @@
             },
             {
               "host": "x86_64-apple-darwin",
-              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32p4-libs-3.3.11.zip",
+ ksum": "SHA-256:2294107f66db6f09b886b337728a981173c9e7eab45a030928a8a5a1370611ca",
+              "size": "59105322"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "5.0.dev1",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-linux-aarch64.tar.gz",
+              "archiveFileName": "esptool-v5.0.dev1-linux-aarch64.tar.gz",
+              "checksum": "SHA-256:bfafa7a7723ebbabfd8b6e3ca5ae00bfead0331de923754aeddb43b2c116a078",
+              "size": "58241736"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-linux-amd64.tar.gz",
+              "archiveFileName": "esptool-v5.0.dev1-linux-amd64.tar.gz",
+              "checksum": "SHA-256:acd0486e96586b99d053a1479acbbbfcae8667227c831cdc53a171f9ccfa27ee",
+              "size": "100740042"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-linux-armv7.tar.gz",
+              "archiveFileName": "esptool-v5.0.dev1-linux-armv7.tar.gz",
+              "checksum": "SHA-256:ea77a38681506761bbb7b0b39c130811ed565667b67ebbdb4d6dcc6cb6e07368",
+              "size": "53451939"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-macos-amd64.tar.gz",
+              "archiveFileName": "esptool-v5.0.dev1-macos-amd64.tar.gz",
+              "checksum": "SHA-256:900a8e90731208bee96647e0e207a43612b9452c2120c4fdc0ff4c6be226257b",
+              "size": "59631998"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-macos-arm64.tar.gz",
+              "archiveFileName": "esptool-v5.0.dev1-macos-arm64.tar.gz",
+              "checksum": "SHA-256:3653f4de73cb4fc6a25351eaf663708e91c65ae3265d75bd54ca4315a4350bb4",
+              "size": "56349992"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-win64.zip",
+              "archiveFileName": "esptool-v5.0.dev1-win64.zip",
+              "checksum": "SHA-256:1e8fd89645daf94f2d4406ec73c9004e617ea921079515f9fd749205eece4d6d",
+              "size": "59102658"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.2.0/esptool-v5.0.dev1-win64.zip",
+              "archiveFileName": "esptool-v5.0.dev1-win64.zip",
+              "checksum": "SHA-256:1e8fd89645daf94f2d4406ec73c9004e617ea921079515f9fd749205eece4d6d",
+              "size": "59102658"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "4.9.dev3",
+          "systems": [
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-linux-amd64.tar.gz",
+              "archiveFileName": "esptool-v4.9.dev3-linux-amd64.tar.gz",
+              "checksum": "SHA-256:4ecaf51836cbf4ea3c19840018bfef3b0b8cd8fc3c95f6e1e043ca5bbeab9bf0",
+              "size": "64958202"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-linux-armv7.tar.gz",
+              "archiveFileName": "esptool-v4.9.dev3-linux-armv7.tar.gz",
+              "checksum": "SHA-256:fff818573bce483ee793ac83c8211f6abf764aa3350f198228859f696a0a0b36",
+              "size": "31530030"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-linux-aarch64.tar.gz",
+              "archiveFileName": "esptool-v4.9.dev3-linux-aarch64.tar.gz",
+              "checksum": "SHA-256:5b274bdff2f62e6a07c3c1dfa51b1128924621f661747eca3dbe0f77972f2f06",
+              "size": "33663882"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-macos-amd64.tar.gz",
+              "archiveFileName": "esptool-v4.9.dev3-macos-amd64.tar.gz",
+              "checksum": "SHA-256:c733c83b58fcf5f642fbb2fddb8ff24640c2c785126cba0821fb70c4a5ceea7a",
+              "size": "32767836"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-macos-arm64.tar.gz",
+              "archiveFileName": "esptool-v4.9.dev3-macos-arm64.tar.gz",
+              "checksum": "SHA-256:83c195a15981e6a5e7a130db2ccfb21e2d8093912e5b003681f9a5abadd71af7",
+              "size": "30121441"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-win64.zip",
+              "archiveFileName": "esptool-v4.9.dev3-win64.zip",
+              "checksum": "SHA-256:890051a4fdc684ff6f4af18d0bb27d274ca940ee0eef716a9455f8c64b25b215",
+              "size": "36072564"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.1.0-RC3/esptool-v4.9.dev3-win64.zip",
+              "archiveFileName": "esptool-v4.9.dev3-win64.zip",
+              "checksum": "SHA-256:890051a4fdc684ff6f4af18d0bb27d274ca940ee0eef716a9455f8c64b25b215",
+              "size": "36072564"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "4.6",
+          "systems": [
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-src.tar.gz",
+              "archiveFileName": "esptool-v4.6-src.tar.gz",
+              "checksum": "SHA-256:22f9bad0cd1cea14e554ac1f4a6d8f67415ff7029a66ce9130756276e7264e5a",
+              "size": "99141"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-src.tar.gz",
+              "archiveFileName": "esptool-v4.6-src.tar.gz",
+              "checksum": "SHA-256:22f9bad0cd1cea14e554ac1f4a6d8f67415ff7029a66ce9130756276e7264e5a",
+              "size": "99141"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-src.tar.gz",
+              "archiveFileName": "esptool-v4.6-src.tar.gz",
+              "checksum": "SHA-256:22f9bad0cd1cea14e554ac1f4a6d8f67415ff7029a66ce9130756276e7264e5a",
+              "size": "99141"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-src.tar.gz",
+              "archiveFileName": "esptool-v4.6-src.tar.gz",
+              "checksum": "SHA-256:22f9bad0cd1cea14e554ac1f4a6d8f67415ff7029a66ce9130756276e7264e5a",
+              "size": "99141"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-macos.tar.gz",
+              "archiveFileName": "esptool-v4.6-macos.tar.gz",
+              "checksum": "SHA-256:885ec69fcffdcb9e7c6eacd2589f13a45ce6bcb6742bea368ec3a73bcca6dd59",
+              "size": "5851297"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-win64.zip",
+              "archiveFileName": "esptool-v4.6-win64.zip",
+              "checksum": "SHA-256:c7c68cd1aa520cbfce488ff6a77818ece272272eb012831b9d9ab1280a7c393f",
+              "size": "6638480"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.9/esptool-v4.6-win64.zip",
+              "archiveFileName": "esptool-v4.6-win64.zip",
+              "checksum": "SHA-256:c7c68cd1aa520cbfce488ff6a77818ece272272eb012831b9d9ab1280a7c393f",
+              "size": "6638480"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "4.5.1",
+          "systems": [
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-src.tar.gz",
+              "archiveFileName": "esptool-v4.5.1-src.tar.gz",
+              "checksum": "SHA-256:aa06831a7d88d8ccde4ea21241e983a08dbdae967290e181658b0d18bffc8f86",
+              "size": "96922"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-src.tar.gz",
+              "archiveFileName": "esptool-v4.5.1-src.tar.gz",
+              "checksum": "SHA-256:aa06831a7d88d8ccde4ea21241e983a08dbdae967290e181658b0d18bffc8f86",
+              "size": "96922"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-src.tar.gz",
+              "archiveFileName": "esptool-v4.5.1-src.tar.gz",
+              "checksum": "SHA-256:aa06831a7d88d8ccde4ea21241e983a08dbdae967290e181658b0d18bffc8f86",
+              "size": "96922"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-src.tar.gz",
+              "archiveFileName": "esptool-v4.5.1-src.tar.gz",
+              "checksum": "SHA-256:aa06831a7d88d8ccde4ea21241e983a08dbdae967290e181658b0d18bffc8f86",
+              "size": "96922"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-macos.tar.gz",
+              "archiveFileName": "esptool-v4.5.1-macos.tar.gz",
+              "checksum": "SHA-256:78b52acfd51541ceb97cee893b7d4d49b8ddc284602be8c73ea47e3d849e0956",
+              "size": "5850888"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-win64.zip",
+              "archiveFileName": "esptool-v4.5.1-win64.zip",
+              "checksum": "SHA-256:64d0c24499d46b80d6bd7a05c98bdacc3455ab6d503cc2a99e35711310216045",
+              "size": "6638448"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.7/esptool-v4.5.1-win64.zip",
+              "archiveFileName": "esptool-v4.5.1-win64.zip",
+              "checksum": "SHA-256:64d0c24499d46b80d6bd7a05c98bdacc3455ab6d503cc2a99e35711310216045",
+              "size": "6638448"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "4.5",
+          "systems": [
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-src.tar.gz",
+              "archiveFileName": "esptool-v4.5-src.tar.gz",
+              "checksum": "SHA-256:0f5d20c4624d913c3c994db57da3c4e5a43bd8437351d9b789f79d3f1b057292",
+              "size": "96621"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-src.tar.gz",
+              "archiveFileName": "esptool-v4.5-src.tar.gz",
+              "checksum": "SHA-256:0f5d20c4624d913c3c994db57da3c4e5a43bd8437351d9b789f79d3f1b057292",
+              "size": "96621"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-src.tar.gz",
+              "archiveFileName": "esptool-v4.5-src.tar.gz",
+              "checksum": "SHA-256:0f5d20c4624d913c3c994db57da3c4e5a43bd8437351d9b789f79d3f1b057292",
+              "size": "96621"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-src.tar.gz",
+              "archiveFileName": "esptool-v4.5-src.tar.gz",
+              "checksum": "SHA-256:0f5d20c4624d913c3c994db57da3c4e5a43bd8437351d9b789f79d3f1b057292",
+              "size": "96621"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-macos.tar.gz",
+              "archiveFileName": "esptool-v4.5-macos.tar.gz",
+              "checksum": "SHA-256:adcce051f282a19f78da30717ff0e4334b0edaf16a7f14d185ba4cae464586e2",
+              "size": "5850835"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.6/esptool-v4.5-win64.zip",
+              "archiveFileName": "esptool-v4.5-win64.zip",
+              "checksum": "SHA-256:a55c5f7d490fbd2cd5fdf486d71f2ed13e3304482d54374b6aa23d42c9b98a96",
+              "size": "6639416"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "4.2.1",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-windows.zip",
+              "archiveFileName": "esptool-4.2.1-windows.zip",
+              "checksum": "SHA-256:582560067bfbd9895f4862eb5fdf87558ddee5d4d30e7575c9b8bcb0dd60fd94",
+              "size": "6368279"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-windows.zip",
+              "archiveFileName": "esptool-4.2.1-windows.zip",
+              "checksum": "SHA-256:582560067bfbd9895f4862eb5fdf87558ddee5d4d30e7575c9b8bcb0dd60fd94",
+              "size": "6368279"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-macos.tar.gz",
+              "archiveFileName": "esptool-4.2.1-macos.tar.gz",
+              "checksum": "SHA-256:a984f7ad8bdb40c42d0d368bf4bb21b69a9587aed46b7b6d7de23ca58a3f150d",
+              "size": "5816598"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-linux.tar.gz",
+              "archiveFileName": "esptool-4.2.1-linux.tar.gz",
+              "checksum": "SHA-256:5a45fb77eb6574554ec2f45230d0b350f26f9c24ab3b6c13c4031ebdf72a34ab",
+              "size": "90123"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-linux.tar.gz",
+              "archiveFileName": "esptool-4.2.1-linux.tar.gz",
+              "checksum": "SHA-256:5a45fb77eb6574554ec2f45230d0b350f26f9c24ab3b6c13c4031ebdf72a34ab",
+              "size": "90123"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-linux.tar.gz",
+              "archiveFileName": "esptool-4.2.1-linux.tar.gz",
+              "checksum": "SHA-256:5a45fb77eb6574554ec2f45230d0b350f26f9c24ab3b6c13c4031ebdf72a34ab",
+              "size": "90123"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.4/esptool-4.2.1-linux.tar.gz",
+              "archiveFileName": "esptool-4.2.1-linux.tar.gz",
+              "checksum": "SHA-256:5a45fb77eb6574554ec2f45230d0b350f26f9c24ab3b6c13c4031ebdf72a34ab",
+              "size": "90123"
+            }
+          ]
+        },
+        {
+          "name": "esptool_py",
+          "version": "3.3.0",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-windows.zip",
+              "archiveFileName": "esptool-3.3-windows.zip",
+              "checksum": "SHA-256:55a1d7165414bf4dbd2bb16ca094e555d671958450f5d1536b457a518d2b15df",
+              "size": "7436864"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-windows.zip",
+              "archiveFileName": "esptool-3.3-windows.zip",
+              "checksum": "SHA-256:55a1d7165414bf4dbd2bb16ca094e555d671958450f5d1536b457a518d2b15df",
+              "size": "7436864"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-macos.tar.gz",
+              "archiveFileName": "esptool-3.3-macos.tar.gz",
+              "checksum": "SHA-256:3e5f7b521ae33c8c63f3b48efc909c08f37bef1a083c0eafa408312c09900afd",
+              "size": "6944975"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-linux.tar.gz",
+              "archiveFileName": "esptool-3.3-linux.tar.gz",
+              "checksum": "SHA-256:fbe91a49e5f5deca4881f5eed32e8903faf97bfd365fe2d0d1512b80bdb67f5e",
+              "size": "97026"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-linux.tar.gz",
+              "archiveFileName": "esptool-3.3-linux.tar.gz",
+              "checksum": "SHA-256:fbe91a49e5f5deca4881f5eed32e8903faf97bfd365fe2d0d1512b80bdb67f5e",
+              "size": "97026"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-linux.tar.gz",
+              "archiveFileName": "esptool-3.3-linux.tar.gz",
+              "checksum": "SHA-256:fbe91a49e5f5deca4881f5eed32e8903faf97bfd365fe2d0d1512b80bdb67f5e",
+              "size": "97026"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/2.0.2/esptool-3.3-linux.tar.gz",
+              "archiveFileName": "esptool-3.3-linu             "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32p4-libs-3.3.11.zip",
               "archiveFileName": "esp32p4-libs-3.3.11.zip",
               "checksum": "SHA-256:315868de4dc8cd78fb1b77e07355c605a296abd40ac9d51e78d2b8bd1c61f737",
               "size": 70114877
@@ -6533,7 +6910,389 @@
               "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
               "size": "58161332"
             },
+           "version": "3.3.13",
+          "systems": [
             {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.11",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.10",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.9",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.8",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.7",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32c6-libs-3.3.7.zip",
+              "archiveFileName": "esp32c6-libs-3.3.7.zip",
+              "checksum": "SHA-256:d5ab38ddfc888f70000a7134ea2ecd0a1a29901a9cfe0905cef6cf9cd1ff3008",
+              "size": "63715770"
+            },
+            {
+              "hos       {
               "host": "x86_64-pc-linux-gnu",
               "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
               "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
@@ -7258,7 +8017,550 @@
             },
             {
               "host": "x86_64-mingw32",
-              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+    48a1cc6680a353908722f962c2c4498817225399681db93cb56762454",
+              "size": "62536206"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.8",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.7",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.6",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+           "version": "3.3.13",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.11",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.10",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.9",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.8",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.7",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32c6-libs-3.3.7.zip",
+              "archiveFileName": "esp32c6-libs-3.3.7.zip",
+              "checksum": "SHA-256:d5ab38ddfc888f70000a7134ea2ecd0a1a29901a9cfe0905cef6cf9cd1ff3008",
+              "size": "63715770"
+            },
+            {
+              "hos          "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
               "archiveFileName": "esp32s3-libs-3.3.12.zip",
               "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
               "size": 91711095
@@ -7894,7 +9196,634 @@
               "host": "x86_64-apple-darwin",
               "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.2/esp32-3.3.2-libs.zip",
               "archiveFileName": "esp32-arduino-libs-idf-release_v5.5-07e9bf49-v1.zip",
-              "checksum": "SHA-256:e5ae9e62d781df941128a526e653bb82decde844604b5ccee62efd12c6b2eaa6",
+              "checksum": "SHA-256:e5ae9e62d781df941128a526e       {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/4.0.0/esp32s3-libs-4.0.0.zip",
+              "archiveFileName": "esp32s3-libs-4.0.0.zip",
+              "checksum": "SHA-256:a7b8bc581b75af1f671d9327f682357da9d8c728374fd296c41fd2e55236d0be",
+              "size": 82585805
+            }
+          ]
+        },
+        {
+          "name": "esp32s3-libs",
+          "version": "3.3.13",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32s3-libs-3.3.13.zip",
+              "archiveFileName": "esp32s3-libs-3.3.13.zip",
+              "checksum": "SHA-256:d9f1073a391806f6e08f2cde761d9725d6feb50b75b5bddbd4141ff2b9a6d39b",
+              "size": 87917655
+            }
+          ]
+        },
+        {
+          "name": "esp32s3-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "x86_64-mingw32",
+    48a1cc6680a353908722f962c2c4498817225399681db93cb56762454",
+              "size": "62536206"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.8",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32p4_es-libs-3.3.8.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.8.zip",
+              "checksum": "SHA-256:fee5520cb99cc91af961fdb20c554cf932c76f2cb5901785726650b3a77feb5f",
+              "size": "61050863"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.7",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32p4_es-libs-3.3.7.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.7.zip",
+              "checksum": "SHA-256:79525e0c0930a293bf34c0150b45828963760d0597b35540b1acc5e0a7f71064",
+              "size": "58299029"
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
+          "version": "3.3.6",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.6/esp32p4_es-libs-3.3.6.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.6.zip",
+              "checksum": "SHA-256:16a855ecafdc7e185d895e559eab43c3063e414b5ba4637cc5aafb7f1637de18",
+              "size": "58161332"
+            },
+           "version": "3.3.13",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.13/esp32c6-libs-3.3.13.zip",
+              "archiveFileName": "esp32c6-libs-3.3.13.zip",
+              "checksum": "SHA-256:cca948832ef609637cddb947294893d6f572c67d90057df8bef159a14f0ec1fc",
+              "size": 69448182
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.11",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.11/esp32c6-libs-3.3.11.zip",
+              "archiveFileName": "esp32c6-libs-3.3.11.zip",
+              "checksum": "SHA-256:dd7374dabadeced8259ea67c331faa7588afbbed92c2727e7b8c5201f6762ee0",
+              "size": 68692102
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.10",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.10/esp32c6-libs-3.3.10.zip",
+              "archiveFileName": "esp32c6-libs-3.3.10.zip",
+              "checksum": "SHA-256:4b9fc7a3ac55af5ac8461302c7129ebcc7a6a4598dbacfb75989fff04d04be7b",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.9",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.9/esp32c6-libs-3.3.9.zip",
+              "archiveFileName": "esp32c6-libs-3.3.9.zip",
+              "checksum": "SHA-256:9ed1b94ae4d23d16593397a08a218d9693ca18a673a8bd5bcbb9c633d358b5ca",
+              "size": "64383699"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.8",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.8/esp32c6-libs-3.3.8.zip",
+              "archiveFileName": "esp32c6-libs-3.3.8.zip",
+              "checksum": "SHA-256:c64dc21f327735ebbc916dccbb6a1a4334e3b7d8c74d5fdbea6913d771225efd",
+              "size": "63909405"
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
+          "version": "3.3.7",
+          "systems": [
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.7/esp32c6-libs-3.3.7.zip",
+              "archiveFileName": "esp32c6-libs-3.3.7.zip",
+              "checksum": "SHA-256:d5ab38ddfc888f70000a7134ea2ecd0a1a29901a9cfe0905cef6cf9cd1ff3008",
+              "size": "63715770"
+            },
+            {
+              "hos653bb82decde844604b5ccee62efd12c6b2eaa6",
               "size": "448900656"
             },
             {
