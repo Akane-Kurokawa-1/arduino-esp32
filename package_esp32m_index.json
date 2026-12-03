@@ -12,7 +12,7 @@
         {
           "name": "esp32m",
           "architecture": "esp32",
-          "version": "4.0.0.1",
+          "version": "4.0.1-a1",
           "category": "ESP32",
           "url": "https://github.com/espressif/arduino-esp32/releases/download/4.0.0/esp32-core-4.0.0.zip",
           "archiveFileName": "esp32-core-4.0.0.zip",
