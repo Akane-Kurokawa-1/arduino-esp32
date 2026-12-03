@@ -1,7 +1,7 @@
 {
   "packages": [
     {
-      "name": "esp32",
+      "name": "esp32m",
       "maintainer": "Espressif Systems",
       "websiteURL": "https://github.com/Akane-Kurokawa-1/arduino-esp32",
       "email": "hristo@espressif.com",
@@ -10,9 +10,9 @@
       },
       "platforms": [
         {
-          "name": "esp32",
+          "name": "esp32m",
           "architecture": "esp32",
-          "version": "4.0.0",
+          "version": "4.0.0.1",
           "category": "ESP32",
           "url": "https://github.com/espressif/arduino-esp32/releases/download/4.0.0/esp32-core-4.0.0.zip",
           "archiveFileName": "esp32-core-4.0.0.zip",
