@@ -3,7 +3,7 @@
     {
       "name": "esp32",
       "maintainer": "Espressif Systems",
-      "websiteURL": "https://github.com/espressif/arduino-esp32",
+      "websiteURL": "https://github.com/Akane-Kurokawa-1/arduino-esp32",
       "email": "hristo@espressif.com",
       "help": {
         "online": "https://esp32.com"
